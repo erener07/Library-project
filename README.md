@@ -1,4 +1,4 @@
-# Library Management System (COMP 337)
+# Library Management System
 
 A simple desktop Library Management System built with C++, Win32 API, and MySQL C API.
 
